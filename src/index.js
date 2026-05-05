@@ -10,8 +10,8 @@ const client = new Client({
     ]
 });
 
-client.once("ready", () => {
-    console.log(`✅ Bot conectado como ${client.user.tag}`);
+client.once("clientReady", () => {
+    console.log(`✅ ${client.user.tag} está online`);
 });
 
 client.on("messageCreate", (message) => {
